@@ -1,0 +1,33 @@
+.tableContainer {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  
+  .customTable {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  }
+  
+  .customTable th {
+    background-color: #0070f3;
+    color: white;
+    padding: 15px;
+    text-align: left;
+  }
+  
+  .customTable td {
+    padding: 15px;
+    border-bottom: 1px solid #f0f0f0;
+  }
+  .customTable tr:last-child td {
+    border-bottom: none;
+  }
+  
+  .customTable tr:hover {
+    background-color: #f8faff;
+  }

@@ -1,0 +1,80 @@
+.container {
+    padding: 60px 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .content {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* تقسيم الصفحة لنصفين: صورة وكلام */
+    gap: 50px;
+    background: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+    align-items: center;
+  }
+  
+  /* تنسيق الصورة */
+  .content img {
+    width: 100%;
+    height: auto;
+    max-height: 450px;
+    object-fit: contain;
+    border-radius: 15px;
+    background: #f9f9f9;
+  }
+  
+  /* تنسيق النصوص */
+  .details {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .details h1 {
+    font-size: 2.2rem;
+    color: #1a1a1a;
+    margin: 0;
+  }
+  
+  .details p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #666;
+  }
+  
+  .price {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #0070f3;
+  }
+  
+  .badge {
+    display: inline-block;
+    align-self: flex-start;
+    background: #e7f3ff;
+    color: #0070f3;
+    padding: 6px 15px;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-transform: uppercase;
+  }
+  
+  /* Responsive: للموبايل نخلي الصورة فوق والكلام تحت */
+  @media (max-width: 768px) {
+    .content {
+      grid-template-columns: 1fr;
+      padding: 20px;
+      gap: 30px;
+    }
+    
+    .details h1 {
+      font-size: 1.8rem;
+    }
+  }
